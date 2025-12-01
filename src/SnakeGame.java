@@ -32,7 +32,7 @@ public class SnakeGame extends JPanel implements ActionListener, KeyListener {
         timer = new javax.swing.Timer(200, this);
         timer.start();
     }
-
+   //test
     // Initialize or restart the game
     void initGame() {
         snake.clear();
